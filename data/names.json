@@ -1,0 +1,2643 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T13:23:45.116Z",
+  "names": [
+    {
+      "name": "Lucifron",
+      "slug": "lucifron",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lucifron.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Magmadar",
+      "slug": "magmadar",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/magmadar.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gehennas",
+      "slug": "gehennas",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/gehennas.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Garr",
+      "slug": "garr",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/garr.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Baron Geddon",
+      "slug": "baron-geddon",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/baron-geddon.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Shazzrah",
+      "slug": "shazzrah",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/shazzrah.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Golemagg Incinerator",
+      "slug": "golemagg-incinerator",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/golemagg-incinerator.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Sulfuron Harbinger",
+      "slug": "sulfuron-harbinger",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/sulfuron-harbinger.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Majordomo Executus",
+      "slug": "majordomo-executus",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/majordomo-executus.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ragnaros",
+      "slug": "ragnaros",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ragnaros.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Onyxia",
+      "slug": "onyxia",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/onyxia.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Razorgore Untamed",
+      "slug": "razorgore-untamed",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/razorgore-untamed.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Vaelastrasz Corrupt",
+      "slug": "vaelastrasz-corrupt",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/vaelastrasz-corrupt.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Broodlord Lashlayer",
+      "slug": "broodlord-lashlayer",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/broodlord-lashlayer.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Firemaw",
+      "slug": "firemaw",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/firemaw.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ebonroc",
+      "slug": "ebonroc",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ebonroc.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Flamegor",
+      "slug": "flamegor",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/flamegor.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Chromaggus",
+      "slug": "chromaggus",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/chromaggus.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Nefarian",
+      "slug": "nefarian",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/nefarian.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "High Priestess Jeklik",
+      "slug": "high-priestess-jeklik",
+      "npcId": 43257,
+      "boss": false,
+      "image": "/images/fallback/high-priestess-jeklik.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/43257"
+    },
+    {
+      "name": "High Priest Venoxis",
+      "slug": "high-priest-venoxis",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/high-priest-venoxis.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "High Priestess Mar'li",
+      "slug": "high-priestess-marli",
+      "npcId": 69132,
+      "boss": true,
+      "image": "/images/fallback/high-priestess-marli.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/69132"
+    },
+    {
+      "name": "Bloodlord Mandokir",
+      "slug": "bloodlord-mandokir",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/bloodlord-mandokir.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "High Priest Thekal",
+      "slug": "high-priest-thekal",
+      "npcId": 14966,
+      "boss": false,
+      "image": "/images/fallback/high-priest-thekal.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/14966"
+    },
+    {
+      "name": "High Priestess Arlokk",
+      "slug": "high-priestess-arlokk",
+      "npcId": 14968,
+      "boss": false,
+      "image": "/images/fallback/high-priestess-arlokk.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/14968"
+    },
+    {
+      "name": "Jin'do Hexxer",
+      "slug": "jindo-hexxer",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/fallback/jindo-hexxer.svg",
+      "imageKind": "avatar",
+      "source": "generated"
+    },
+    {
+      "name": "Gahz'ranka",
+      "slug": "gahzranka",
+      "npcId": 15139,
+      "boss": false,
+      "image": "/images/fallback/gahzranka.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15139"
+    },
+    {
+      "name": "Hakkar Soulflayer",
+      "slug": "hakkar-soulflayer",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/hakkar-soulflayer.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gri'lek",
+      "slug": "grilek",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/grilek.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Hazza'rah",
+      "slug": "hazzarah",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/hazzarah.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Renataki",
+      "slug": "renataki",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/renataki.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Wushoolay",
+      "slug": "wushoolay",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/wushoolay.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Kurinnaxx",
+      "slug": "kurinnaxx",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/kurinnaxx.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "General Rajaxx",
+      "slug": "general-rajaxx",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/general-rajaxx.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Moam",
+      "slug": "moam",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/moam.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Buru Gorger",
+      "slug": "buru-gorger",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/buru-gorger.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ayamiss Hunter",
+      "slug": "ayamiss-hunter",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ayamiss-hunter.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ossirian Unscarred",
+      "slug": "ossirian-unscarred",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ossirian-unscarred.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Prophet Skeram",
+      "slug": "prophet-skeram",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/prophet-skeram.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Lord Kri",
+      "slug": "lord-kri",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lord-kri.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Princess Yauj",
+      "slug": "princess-yauj",
+      "npcId": 15543,
+      "boss": true,
+      "image": "/images/fallback/princess-yauj.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15543"
+    },
+    {
+      "name": "Vem",
+      "slug": "vem",
+      "npcId": 15544,
+      "boss": true,
+      "image": "/images/fallback/vem.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15544"
+    },
+    {
+      "name": "Battleguard Sartura",
+      "slug": "battleguard-sartura",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/battleguard-sartura.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Fankriss Unyielding",
+      "slug": "fankriss-unyielding",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/fankriss-unyielding.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Viscidus",
+      "slug": "viscidus",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/viscidus.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Princess Huhuran",
+      "slug": "princess-huhuran",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/princess-huhuran.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Emperor Vek'lor",
+      "slug": "emperor-veklor",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/emperor-veklor.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Emperor Vek'nilash",
+      "slug": "emperor-veknilash",
+      "npcId": 15275,
+      "boss": true,
+      "image": "/images/fallback/emperor-veknilash.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15275"
+    },
+    {
+      "name": "Ouro",
+      "slug": "ouro",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ouro.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "C'Thun",
+      "slug": "cthun",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/cthun.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Anub'Rekhan",
+      "slug": "anubrekhan",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/anubrekhan.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Grand Widow Faerlina",
+      "slug": "grand-widow-faerlina",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/grand-widow-faerlina.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Maexxna",
+      "slug": "maexxna",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/maexxna.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Noth Plaguebringer",
+      "slug": "noth-plaguebringer",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/noth-plaguebringer.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Heigan Unclean",
+      "slug": "heigan-unclean",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/heigan-unclean.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Loatheb",
+      "slug": "loatheb",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/loatheb.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Instructor Razuvious",
+      "slug": "instructor-razuvious",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/instructor-razuvious.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gothik Harvester",
+      "slug": "gothik-harvester",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/gothik-harvester.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Highlord Mograine",
+      "slug": "highlord-mograine",
+      "npcId": 16062,
+      "boss": true,
+      "image": "/images/fallback/highlord-mograine.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16062"
+    },
+    {
+      "name": "Thane Korth'azz",
+      "slug": "thane-korthazz",
+      "npcId": 16064,
+      "boss": true,
+      "image": "/images/fallback/thane-korthazz.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16064"
+    },
+    {
+      "name": "Lady Blaumeux",
+      "slug": "lady-blaumeux",
+      "npcId": 16065,
+      "boss": true,
+      "image": "/images/fallback/lady-blaumeux.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16065"
+    },
+    {
+      "name": "Sir Zeliek",
+      "slug": "sir-zeliek",
+      "npcId": 16063,
+      "boss": true,
+      "image": "/images/fallback/sir-zeliek.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16063"
+    },
+    {
+      "name": "Patchwerk",
+      "slug": "patchwerk",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/patchwerk.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Grobbulus",
+      "slug": "grobbulus",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/grobbulus.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gluth",
+      "slug": "gluth",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/gluth.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Thaddius",
+      "slug": "thaddius",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/thaddius.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Sapphiron",
+      "slug": "sapphiron",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/sapphiron.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Kel'Thuzad",
+      "slug": "kelthuzad",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/kelthuzad.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Rokad Ravager",
+      "slug": "rokad-ravager",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/rokad-ravager.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Shadikith Glider",
+      "slug": "shadikith-glider",
+      "npcId": 16180,
+      "boss": true,
+      "image": "/images/fallback/shadikith-glider.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16180"
+    },
+    {
+      "name": "Hyakiss Lurker",
+      "slug": "hyakiss-lurker",
+      "npcId": 16179,
+      "boss": true,
+      "image": "/images/fallback/hyakiss-lurker.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/16179"
+    },
+    {
+      "name": "Attumen Huntsman",
+      "slug": "attumen-huntsman",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/attumen-huntsman.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Moroes",
+      "slug": "moroes",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/moroes.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Maiden",
+      "slug": "maiden",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/maiden.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "M'uru",
+      "slug": "muru",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/muru.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Entropius",
+      "slug": "entropius",
+      "npcId": 25840,
+      "boss": true,
+      "image": "/images/fallback/entropius.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/25840"
+    },
+    {
+      "name": "Kil'jaeden",
+      "slug": "kiljaeden",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/kiljaeden.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Akil'zon",
+      "slug": "akilzon",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/akilzon.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Nalorakk",
+      "slug": "nalorakk",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/nalorakk.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Jan'alai",
+      "slug": "janalai",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/janalai.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Halazzi",
+      "slug": "halazzi",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/halazzi.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Hex Lord Malacrass",
+      "slug": "hex-lord-malacrass",
+      "npcId": 24239,
+      "boss": true,
+      "image": "/images/hex-lord-malacrass.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/24239"
+    },
+    {
+      "name": "Zul'jin",
+      "slug": "zuljin",
+      "npcId": 130255,
+      "boss": false,
+      "image": "/images/fallback/zuljin.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/130255"
+    },
+    {
+      "name": "Archavon the Stone Watcher",
+      "slug": "archavon-the-stone-watcher",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/archavon-the-stone-watcher.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Emalon Storm Watcher",
+      "slug": "emalon-storm-watcher",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/emalon-storm-watcher.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Koralon Flame Watcher",
+      "slug": "koralon-flame-watcher",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/koralon-flame-watcher.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Toravon Ice Watcher",
+      "slug": "toravon-ice-watcher",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/toravon-ice-watcher.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Sartharion",
+      "slug": "sartharion",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/sartharion.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Malygos",
+      "slug": "malygos",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/malygos.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Flame Leviathan",
+      "slug": "flame-leviathan",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/flame-leviathan.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ignis Furnace Master",
+      "slug": "ignis-furnace-master",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ignis-furnace-master.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Razorscale",
+      "slug": "razorscale",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/razorscale.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "XT-002 Deconstructor",
+      "slug": "xt-002-deconstructor",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/xt-002-deconstructor.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Steelbreaker",
+      "slug": "steelbreaker",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/steelbreaker.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Runemaster Molgeim",
+      "slug": "runemaster-molgeim",
+      "npcId": 32927,
+      "boss": true,
+      "image": "/images/fallback/runemaster-molgeim.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/32927"
+    },
+    {
+      "name": "Stormcaller Brundir",
+      "slug": "stormcaller-brundir",
+      "npcId": 32857,
+      "boss": true,
+      "image": "/images/fallback/stormcaller-brundir.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/32857"
+    },
+    {
+      "name": "Kologarn",
+      "slug": "kologarn",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/kologarn.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Auriaya",
+      "slug": "auriaya",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/auriaya.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Hodir",
+      "slug": "hodir",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/hodir.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Thorim",
+      "slug": "thorim",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/thorim.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Freya",
+      "slug": "freya",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/freya.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Mimiron",
+      "slug": "mimiron",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/mimiron.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "General Vezax",
+      "slug": "general-vezax",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/general-vezax.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Yogg-Saron",
+      "slug": "yogg-saron",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/yogg-saron.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Algalon Observer",
+      "slug": "algalon-observer",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/algalon-observer.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gormok Impaler",
+      "slug": "gormok-impaler",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/gormok-impaler.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Acidmaw",
+      "slug": "acidmaw",
+      "npcId": 35144,
+      "boss": true,
+      "image": "/images/fallback/acidmaw.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/35144"
+    },
+    {
+      "name": "Dreadscale",
+      "slug": "dreadscale",
+      "npcId": 34799,
+      "boss": true,
+      "image": "/images/fallback/dreadscale.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/34799"
+    },
+    {
+      "name": "Icehowl",
+      "slug": "icehowl",
+      "npcId": 34797,
+      "boss": true,
+      "image": "/images/fallback/icehowl.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/34797"
+    },
+    {
+      "name": "Lord Jaraxxus",
+      "slug": "lord-jaraxxus",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lord-jaraxxus.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Eydis Darkbane",
+      "slug": "eydis-darkbane",
+      "npcId": 34496,
+      "boss": true,
+      "image": "/images/fallback/eydis-darkbane.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/34496"
+    },
+    {
+      "name": "Fjola Lightbane",
+      "slug": "fjola-lightbane",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/fjola-lightbane.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Anub'arak",
+      "slug": "anubarak",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/anubarak.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Lord Marrowgar",
+      "slug": "lord-marrowgar",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lord-marrowgar.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Lady Deathwhisper",
+      "slug": "lady-deathwhisper",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lady-deathwhisper.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Deathbringer Saurfang",
+      "slug": "deathbringer-saurfang",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/deathbringer-saurfang.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Festergut",
+      "slug": "festergut",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/festergut.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Rotface",
+      "slug": "rotface",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/rotface.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Professor Putricide",
+      "slug": "professor-putricide",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/professor-putricide.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Prince Keleseth",
+      "slug": "prince-keleseth",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/prince-keleseth.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Prince Taldaram",
+      "slug": "prince-taldaram",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/prince-taldaram.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Prince Valanar",
+      "slug": "prince-valanar",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/prince-valanar.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Blood-Queen Lana'thel",
+      "slug": "blood-queen-lanathel",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/blood-queen-lanathel.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Valithria Dreamwalker",
+      "slug": "valithria-dreamwalker",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/valithria-dreamwalker.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Sindragosa",
+      "slug": "sindragosa",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/sindragosa.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Lich King",
+      "slug": "lich-king",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lich-king.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Halion",
+      "slug": "halion",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/halion.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Argaloth",
+      "slug": "argaloth",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/argaloth.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Occu'thar",
+      "slug": "occuthar",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/occuthar.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Alizabal",
+      "slug": "alizabal",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/alizabal.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Halfus Wyrmbreaker",
+      "slug": "halfus-wyrmbreaker",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/halfus-wyrmbreaker.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Valiona",
+      "slug": "valiona",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/valiona.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Theralion",
+      "slug": "theralion",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/theralion.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Cho'gall",
+      "slug": "chogall",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/chogall.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Sinestra",
+      "slug": "sinestra",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/sinestra.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Magmaw",
+      "slug": "magmaw",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/magmaw.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Atramedes",
+      "slug": "atramedes",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/atramedes.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Chimaeron",
+      "slug": "chimaeron",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/chimaeron.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Maloriak",
+      "slug": "maloriak",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/maloriak.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Al'Akir",
+      "slug": "alakir",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/alakir.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Beth'tilac",
+      "slug": "bethtilac",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/bethtilac.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Lord Rhyolith",
+      "slug": "lord-rhyolith",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/lord-rhyolith.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Alysrazor",
+      "slug": "alysrazor",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/alysrazor.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Shannox",
+      "slug": "shannox",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/shannox.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Baleroc",
+      "slug": "baleroc",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/baleroc.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Majordomo Staghelm",
+      "slug": "majordomo-staghelm",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/majordomo-staghelm.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Morchok",
+      "slug": "morchok",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/morchok.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Warlord Zon'ozz",
+      "slug": "warlord-zonozz",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/warlord-zonozz.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Yor'sahj Unsleeping",
+      "slug": "yorsahj-unsleeping",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/yorsahj-unsleeping.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Hagara Stormbinder",
+      "slug": "hagara-stormbinder",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/hagara-stormbinder.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Ultraxion",
+      "slug": "ultraxion",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ultraxion.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Warmaster Blackhorn",
+      "slug": "warmaster-blackhorn",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/warmaster-blackhorn.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Deathwing",
+      "slug": "deathwing",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/deathwing.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Feng the Accursed",
+      "slug": "feng-the-accursed",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/feng-the-accursed.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Gara'jal Spiritbinder",
+      "slug": "garajal-spiritbinder",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/garajal-spiritbinder.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Meng Demented",
+      "slug": "meng-demented",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/meng-demented.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Qiang Merciless",
+      "slug": "qiang-merciless",
+      "npcId": 60709,
+      "boss": true,
+      "image": "/images/fallback/qiang-merciless.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/60709"
+    },
+    {
+      "name": "Subetai Swift",
+      "slug": "subetai-swift",
+      "npcId": 60710,
+      "boss": true,
+      "image": "/images/fallback/subetai-swift.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/60710"
+    },
+    {
+      "name": "Zian of Endless Shadow",
+      "slug": "zian-of-endless-shadow",
+      "npcId": 60701,
+      "boss": true,
+      "image": "/images/zian-of-endless-shadow.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/60701"
+    },
+    {
+      "name": "Elegon",
+      "slug": "elegon",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/elegon.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Jan-xi",
+      "slug": "jan-xi",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/jan-xi.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Qin-xi",
+      "slug": "qin-xi",
+      "npcId": 60399,
+      "boss": true,
+      "image": "/images/fallback/qin-xi.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/60399"
+    },
+    {
+      "name": "Imperial Vizier Zor'lok",
+      "slug": "imperial-vizier-zorlok",
+      "npcId": 62980,
+      "boss": true,
+      "image": "/images/imperial-vizier-zorlok.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62980"
+    },
+    {
+      "name": "Blade Lord Ta'yak",
+      "slug": "blade-lord-tayak",
+      "npcId": 62543,
+      "boss": true,
+      "image": "/images/blade-lord-tayak.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62543"
+    },
+    {
+      "name": "Garalon",
+      "slug": "garalon",
+      "npcId": 62164,
+      "boss": true,
+      "image": "/images/garalon.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62164"
+    },
+    {
+      "name": "Wind Lord Mel'jarak",
+      "slug": "wind-lord-meljarak",
+      "npcId": 62397,
+      "boss": true,
+      "image": "/images/wind-lord-meljarak.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62397"
+    },
+    {
+      "name": "Amber-Shaper Un'sok",
+      "slug": "amber-shaper-unsok",
+      "npcId": 62511,
+      "boss": true,
+      "image": "/images/amber-shaper-unsok.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62511"
+    },
+    {
+      "name": "Grand Empress Shek'zeer",
+      "slug": "grand-empress-shekzeer",
+      "npcId": 62837,
+      "boss": true,
+      "image": "/images/grand-empress-shekzeer.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62837"
+    },
+    {
+      "name": "Tsulong",
+      "slug": "tsulong",
+      "npcId": 62442,
+      "boss": true,
+      "image": "/images/tsulong.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62442"
+    },
+    {
+      "name": "Lei Shi",
+      "slug": "lei-shi",
+      "npcId": 62983,
+      "boss": true,
+      "image": "/images/lei-shi.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/62983"
+    },
+    {
+      "name": "Sha of Fear",
+      "slug": "sha-of-fear",
+      "npcId": 60999,
+      "boss": true,
+      "image": "/images/sha-of-fear.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/60999"
+    },
+    {
+      "name": "Jin'rokh Breaker",
+      "slug": "jinrokh-breaker",
+      "npcId": 69465,
+      "boss": true,
+      "image": "/images/jinrokh-breaker.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/69465"
+    },
+    {
+      "name": "Horridon",
+      "slug": "horridon",
+      "npcId": 68476,
+      "boss": true,
+      "image": "/images/horridon.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68476"
+    },
+    {
+      "name": "Tortos",
+      "slug": "tortos",
+      "npcId": 67977,
+      "boss": true,
+      "image": "/images/tortos.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/67977"
+    },
+    {
+      "name": "Megaera",
+      "slug": "megaera",
+      "npcId": 68065,
+      "boss": false,
+      "image": "/images/megaera.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68065"
+    },
+    {
+      "name": "Ji-Kun",
+      "slug": "ji-kun",
+      "npcId": 69712,
+      "boss": true,
+      "image": "/images/ji-kun.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/69712"
+    },
+    {
+      "name": "Durumu Forgotten",
+      "slug": "durumu-forgotten",
+      "npcId": 68036,
+      "boss": true,
+      "image": "/images/durumu-forgotten.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68036"
+    },
+    {
+      "name": "Primordius",
+      "slug": "primordius",
+      "npcId": 69017,
+      "boss": true,
+      "image": "/images/primordius.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/69017"
+    },
+    {
+      "name": "Iron Qon",
+      "slug": "iron-qon",
+      "npcId": 68078,
+      "boss": true,
+      "image": "/images/iron-qon.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68078"
+    },
+    {
+      "name": "Lu'lin",
+      "slug": "lulin",
+      "npcId": 68905,
+      "boss": true,
+      "image": "/images/lulin.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68905"
+    },
+    {
+      "name": "Suen",
+      "slug": "suen",
+      "npcId": 68904,
+      "boss": true,
+      "image": "/images/fallback/suen.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/68904"
+    },
+    {
+      "name": "Lei Shen",
+      "slug": "lei-shen",
+      "npcId": 68397,
+      "boss": true,
+      "image": "/images/lei-shen.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/68397"
+    },
+    {
+      "name": "Ra-den",
+      "slug": "ra-den",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/ra-den.png",
+      "imageKind": "journal",
+      "source": "wowhead:journal"
+    },
+    {
+      "name": "Immerseus",
+      "slug": "immerseus",
+      "npcId": 71543,
+      "boss": true,
+      "image": "/images/immerseus.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/71543"
+    },
+    {
+      "name": "Norushen",
+      "slug": "norushen",
+      "npcId": 153325,
+      "boss": true,
+      "image": "/images/norushen.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/153325"
+    },
+    {
+      "name": "Galakras",
+      "slug": "galakras",
+      "npcId": 72249,
+      "boss": true,
+      "image": "/images/galakras.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/72249"
+    },
+    {
+      "name": "General Nazgrim",
+      "slug": "general-nazgrim",
+      "npcId": 71515,
+      "boss": true,
+      "image": "/images/general-nazgrim.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/71515"
+    },
+    {
+      "name": "Malkorok",
+      "slug": "malkorok",
+      "npcId": 71454,
+      "boss": true,
+      "image": "/images/malkorok.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/71454"
+    },
+    {
+      "name": "MOTHER",
+      "slug": "mother",
+      "npcId": 140853,
+      "boss": true,
+      "image": "/images/mother.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/140853"
+    },
+    {
+      "name": "N'Zoth Corruptor",
+      "slug": "nzoth-corruptor",
+      "npcId": 158041,
+      "boss": true,
+      "image": "/images/nzoth-corruptor.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/158041"
+    },
+    {
+      "name": "Shriekwing",
+      "slug": "shriekwing",
+      "npcId": 172145,
+      "boss": true,
+      "image": "/images/shriekwing.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/172145"
+    },
+    {
+      "name": "Huntsman Altimor",
+      "slug": "huntsman-altimor",
+      "npcId": 165066,
+      "boss": true,
+      "image": "/images/huntsman-altimor.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/165066"
+    },
+    {
+      "name": "Hungering Destroyer",
+      "slug": "hungering-destroyer",
+      "npcId": 164261,
+      "boss": true,
+      "image": "/images/hungering-destroyer.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/164261"
+    },
+    {
+      "name": "Artificer Xy'mox",
+      "slug": "artificer-xymox",
+      "npcId": 166644,
+      "boss": true,
+      "image": "/images/artificer-xymox.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/166644"
+    },
+    {
+      "name": "Lady Inerva Darkvein",
+      "slug": "lady-inerva-darkvein",
+      "npcId": 167517,
+      "boss": true,
+      "image": "/images/lady-inerva-darkvein.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/167517"
+    },
+    {
+      "name": "Sludgefist",
+      "slug": "sludgefist",
+      "npcId": 174733,
+      "boss": true,
+      "image": "/images/sludgefist.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/174733"
+    },
+    {
+      "name": "Sire Denathrius",
+      "slug": "sire-denathrius",
+      "npcId": 168938,
+      "boss": true,
+      "image": "/images/sire-denathrius.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/168938"
+    },
+    {
+      "name": "Tarragrue",
+      "slug": "tarragrue",
+      "npcId": 152253,
+      "boss": true,
+      "image": "/images/tarragrue.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/152253"
+    },
+    {
+      "name": "Remnant of Ner'zhul",
+      "slug": "remnant-of-nerzhul",
+      "npcId": 175729,
+      "boss": true,
+      "image": "/images/remnant-of-nerzhul.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/175729"
+    },
+    {
+      "name": "Soulrender Dormazain",
+      "slug": "soulrender-dormazain",
+      "npcId": 175727,
+      "boss": true,
+      "image": "/images/soulrender-dormazain.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/175727"
+    },
+    {
+      "name": "Painsmith Raznal",
+      "slug": "painsmith-raznal",
+      "npcId": 176523,
+      "boss": true,
+      "image": "/images/painsmith-raznal.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/176523"
+    },
+    {
+      "name": "Fatescribe Roh-Kalo",
+      "slug": "fatescribe-roh-kalo",
+      "npcId": 179390,
+      "boss": true,
+      "image": "/images/fatescribe-roh-kalo.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/179390"
+    },
+    {
+      "name": "Sylvanas Windrunner",
+      "slug": "sylvanas-windrunner",
+      "npcId": 175732,
+      "boss": true,
+      "image": "/images/sylvanas-windrunner.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/175732"
+    },
+    {
+      "name": "Skolex, Insatiable Ravener",
+      "slug": "skolex-insatiable-ravener",
+      "npcId": 183937,
+      "boss": true,
+      "image": "/images/skolex-insatiable-ravener.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/183937"
+    },
+    {
+      "name": "Dausegne, Fallen Oracle",
+      "slug": "dausegne-fallen-oracle",
+      "npcId": 181224,
+      "boss": true,
+      "image": "/images/dausegne-fallen-oracle.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/181224"
+    },
+    {
+      "name": "Lihuvim, Principal Architect",
+      "slug": "lihuvim-principal-architect",
+      "npcId": 182169,
+      "boss": true,
+      "image": "/images/lihuvim-principal-architect.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/182169"
+    },
+    {
+      "name": "Halondrus Reclaimer",
+      "slug": "halondrus-reclaimer",
+      "npcId": 184915,
+      "boss": true,
+      "image": "/images/halondrus-reclaimer.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/184915"
+    },
+    {
+      "name": "Anduin Wrynn",
+      "slug": "anduin-wrynn",
+      "npcId": 181954,
+      "boss": true,
+      "image": "/images/anduin-wrynn.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/181954"
+    },
+    {
+      "name": "Rygelon",
+      "slug": "rygelon",
+      "npcId": 182777,
+      "boss": true,
+      "image": "/images/rygelon.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/182777"
+    },
+    {
+      "name": "Jailer",
+      "slug": "jailer",
+      "npcId": 102451,
+      "boss": false,
+      "image": "/images/jailer.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/102451"
+    },
+    {
+      "name": "Eranog",
+      "slug": "eranog",
+      "npcId": 184972,
+      "boss": true,
+      "image": "/images/eranog.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/184972"
+    },
+    {
+      "name": "Terros",
+      "slug": "terros",
+      "npcId": 190496,
+      "boss": true,
+      "image": "/images/terros.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/190496"
+    },
+    {
+      "name": "Sennarth, Cold Breath",
+      "slug": "sennarth-cold-breath",
+      "npcId": 187967,
+      "boss": true,
+      "image": "/images/sennarth-cold-breath.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/187967"
+    },
+    {
+      "name": "Dathea, Ascended",
+      "slug": "dathea-ascended",
+      "npcId": 189813,
+      "boss": true,
+      "image": "/images/dathea-ascended.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/189813"
+    },
+    {
+      "name": "Kurog Grimtotem",
+      "slug": "kurog-grimtotem",
+      "npcId": 181378,
+      "boss": true,
+      "image": "/images/kurog-grimtotem.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/181378"
+    },
+    {
+      "name": "Broodkeeper Diurna",
+      "slug": "broodkeeper-diurna",
+      "npcId": 190245,
+      "boss": true,
+      "image": "/images/broodkeeper-diurna.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/190245"
+    },
+    {
+      "name": "Raszageth Storm-Eater",
+      "slug": "raszageth-storm-eater",
+      "npcId": 189492,
+      "boss": true,
+      "image": "/images/raszageth-storm-eater.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/189492"
+    },
+    {
+      "name": "Kazzara, Hellforged",
+      "slug": "kazzara-hellforged",
+      "npcId": 201261,
+      "boss": false,
+      "image": "/images/kazzara-hellforged.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/201261"
+    },
+    {
+      "name": "Rashok, Elder",
+      "slug": "rashok-elder",
+      "npcId": 201320,
+      "boss": true,
+      "image": "/images/rashok-elder.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/201320"
+    },
+    {
+      "name": "Zskarn",
+      "slug": "zskarn",
+      "npcId": 202637,
+      "boss": true,
+      "image": "/images/zskarn.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/202637"
+    },
+    {
+      "name": "Magmorax",
+      "slug": "magmorax",
+      "npcId": 201579,
+      "boss": true,
+      "image": "/images/magmorax.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/201579"
+    },
+    {
+      "name": "Scalecommander Sarkareth",
+      "slug": "scalecommander-sarkareth",
+      "npcId": 184308,
+      "boss": false,
+      "image": "/images/scalecommander-sarkareth.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/184308"
+    },
+    {
+      "name": "Gnarlroot",
+      "slug": "gnarlroot",
+      "npcId": 209333,
+      "boss": true,
+      "image": "/images/gnarlroot.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/209333"
+    },
+    {
+      "name": "Igira Cruel",
+      "slug": "igira-cruel",
+      "npcId": 200926,
+      "boss": true,
+      "image": "/images/igira-cruel.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/200926"
+    },
+    {
+      "name": "Volcoross",
+      "slug": "volcoross",
+      "npcId": 208478,
+      "boss": true,
+      "image": "/images/volcoross.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/208478"
+    },
+    {
+      "name": "Larodar, Keeper of Flame",
+      "slug": "larodar-keeper-of-flame",
+      "npcId": 208445,
+      "boss": true,
+      "image": "/images/larodar-keeper-of-flame.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/208445"
+    },
+    {
+      "name": "Nymue, Weaver of Cycle",
+      "slug": "nymue-weaver-of-cycle",
+      "npcId": 206172,
+      "boss": true,
+      "image": "/images/nymue-weaver-of-cycle.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/206172"
+    },
+    {
+      "name": "Smolderon",
+      "slug": "smolderon",
+      "npcId": 200927,
+      "boss": true,
+      "image": "/images/smolderon.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/200927"
+    },
+    {
+      "name": "Tindral Sageswift",
+      "slug": "tindral-sageswift",
+      "npcId": 209090,
+      "boss": true,
+      "image": "/images/fallback/tindral-sageswift.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/209090"
+    },
+    {
+      "name": "Fyrakk Blazing",
+      "slug": "fyrakk-blazing",
+      "npcId": 204931,
+      "boss": true,
+      "image": "/images/fyrakk-blazing.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/204931"
+    },
+    {
+      "name": "Ulgrax Devourer",
+      "slug": "ulgrax-devourer",
+      "npcId": 215657,
+      "boss": true,
+      "image": "/images/ulgrax-devourer.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/215657"
+    },
+    {
+      "name": "Sikran, Captain Sureki",
+      "slug": "sikran-captain-sureki",
+      "npcId": 219853,
+      "boss": true,
+      "image": "/images/sikran-captain-sureki.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/219853"
+    },
+    {
+      "name": "Rasha'nan",
+      "slug": "rashanan",
+      "npcId": 224552,
+      "boss": true,
+      "image": "/images/rashanan.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/224552"
+    },
+    {
+      "name": "Broodtwister Ovi'nax",
+      "slug": "broodtwister-ovinax",
+      "npcId": 214506,
+      "boss": true,
+      "image": "/images/broodtwister-ovinax.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/214506"
+    },
+    {
+      "name": "Nexus-Princess Ky'veza",
+      "slug": "nexus-princess-kyveza",
+      "npcId": 249832,
+      "boss": true,
+      "image": "/images/nexus-princess-kyveza.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/249832"
+    },
+    {
+      "name": "Queen Ansurek",
+      "slug": "queen-ansurek",
+      "npcId": 218370,
+      "boss": true,
+      "image": "/images/queen-ansurek.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/218370"
+    },
+    {
+      "name": "Vexie",
+      "slug": "vexie",
+      "npcId": 73517,
+      "boss": false,
+      "image": "/images/fallback/vexie.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/73517"
+    },
+    {
+      "name": "Rik Reverb",
+      "slug": "rik-reverb",
+      "npcId": 228648,
+      "boss": true,
+      "image": "/images/rik-reverb.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/228648"
+    },
+    {
+      "name": "Stix Bunkjunker",
+      "slug": "stix-bunkjunker",
+      "npcId": 230322,
+      "boss": true,
+      "image": "/images/stix-bunkjunker.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/230322"
+    },
+    {
+      "name": "Sprocketmonger Lockenstock",
+      "slug": "sprocketmonger-lockenstock",
+      "npcId": 230583,
+      "boss": true,
+      "image": "/images/sprocketmonger-lockenstock.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/230583"
+    },
+    {
+      "name": "Mug'Zee",
+      "slug": "mugzee",
+      "npcId": 229953,
+      "boss": true,
+      "image": "/images/mugzee.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/229953"
+    },
+    {
+      "name": "Chrome King Gallywix",
+      "slug": "chrome-king-gallywix",
+      "npcId": 231075,
+      "boss": true,
+      "image": "/images/chrome-king-gallywix.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/231075"
+    },
+    {
+      "name": "Plexus Sentinel",
+      "slug": "plexus-sentinel",
+      "npcId": 233814,
+      "boss": true,
+      "image": "/images/plexus-sentinel.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/233814"
+    },
+    {
+      "name": "Loom'ithar",
+      "slug": "loomithar",
+      "npcId": 233815,
+      "boss": true,
+      "image": "/images/loomithar.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/233815"
+    },
+    {
+      "name": "Soulbinder Naazindhri",
+      "slug": "soulbinder-naazindhri",
+      "npcId": 233816,
+      "boss": true,
+      "image": "/images/soulbinder-naazindhri.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/233816"
+    },
+    {
+      "name": "Forgeweaver Araz",
+      "slug": "forgeweaver-araz",
+      "npcId": 247989,
+      "boss": true,
+      "image": "/images/forgeweaver-araz.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/247989"
+    },
+    {
+      "name": "Fractillus",
+      "slug": "fractillus",
+      "npcId": 237861,
+      "boss": true,
+      "image": "/images/fractillus.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/237861"
+    },
+    {
+      "name": "Nexus-King Salhadaar",
+      "slug": "nexus-king-salhadaar",
+      "npcId": 245826,
+      "boss": true,
+      "image": "/images/nexus-king-salhadaar.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/245826"
+    },
+    {
+      "name": "Dimensius, All-Devouring",
+      "slug": "dimensius-all-devouring",
+      "npcId": 233824,
+      "boss": true,
+      "image": "/images/dimensius-all-devouring.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/233824"
+    },
+    {
+      "name": "Imperator Averzian",
+      "slug": "imperator-averzian",
+      "npcId": 240435,
+      "boss": true,
+      "image": "/images/imperator-averzian.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/240435"
+    },
+    {
+      "name": "Vorasius",
+      "slug": "vorasius",
+      "npcId": 240434,
+      "boss": true,
+      "image": "/images/vorasius.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/240434"
+    },
+    {
+      "name": "Fallen-King Salhadaar",
+      "slug": "fallen-king-salhadaar",
+      "npcId": 240432,
+      "boss": true,
+      "image": "/images/fallen-king-salhadaar.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/240432"
+    },
+    {
+      "name": "Vaelgor",
+      "slug": "vaelgor",
+      "npcId": 242056,
+      "boss": true,
+      "image": "/images/vaelgor.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/242056"
+    },
+    {
+      "name": "Ezzorak",
+      "slug": "ezzorak",
+      "npcId": 244552,
+      "boss": false,
+      "image": "/images/fallback/ezzorak.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/244552"
+    },
+    {
+      "name": "Chimaerus",
+      "slug": "chimaerus",
+      "npcId": 256116,
+      "boss": true,
+      "image": "/images/chimaerus.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/256116"
+    },
+    {
+      "name": "Belo'ren",
+      "slug": "beloren",
+      "npcId": 240387,
+      "boss": true,
+      "image": "/images/beloren.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/240387"
+    },
+    {
+      "name": "Rotmire",
+      "slug": "rotmire",
+      "npcId": 254176,
+      "boss": true,
+      "image": "/images/rotmire.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/254176"
+    },
+    {
+      "name": "Nek'zali Soulcoiler",
+      "slug": "nekzali-soulcoiler",
+      "npcId": 259927,
+      "boss": false,
+      "image": "/images/fallback/nekzali-soulcoiler.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/259927"
+    },
+    {
+      "name": "Vashnik Malignant",
+      "slug": "vashnik-malignant",
+      "npcId": 259181,
+      "boss": false,
+      "image": "/images/fallback/vashnik-malignant.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/259181"
+    },
+    {
+      "name": "Sszorak",
+      "slug": "sszorak",
+      "npcId": 257347,
+      "boss": true,
+      "image": "/images/sszorak.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/257347"
+    },
+    {
+      "name": "Ula'tek",
+      "slug": "ulatek",
+      "npcId": 266888,
+      "boss": false,
+      "image": "/images/ulatek.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/266888"
+    },
+    {
+      "name": "Kith'ix",
+      "slug": "kithix",
+      "npcId": 267861,
+      "boss": true,
+      "image": "/images/fallback/kithix.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/267861"
+    },
+    {
+      "name": "Nymrissa Wavecaller",
+      "slug": "nymrissa-wavecaller",
+      "npcId": 252959,
+      "boss": true,
+      "image": "/images/nymrissa-wavecaller.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/252959"
+    },
+    {
+      "name": "Azuregos",
+      "slug": "azuregos",
+      "npcId": 121820,
+      "boss": false,
+      "image": "/images/fallback/azuregos.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/121820"
+    },
+    {
+      "name": "Lord Kazzak",
+      "slug": "lord-kazzak",
+      "npcId": 121818,
+      "boss": false,
+      "image": "/images/fallback/lord-kazzak.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/121818"
+    },
+    {
+      "name": "Emeriss",
+      "slug": "emeriss",
+      "npcId": 121913,
+      "boss": false,
+      "image": "/images/fallback/emeriss.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/121913"
+    },
+    {
+      "name": "Lethon",
+      "slug": "lethon",
+      "npcId": 121821,
+      "boss": false,
+      "image": "/images/fallback/lethon.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/121821"
+    },
+    {
+      "name": "Taerar",
+      "slug": "taerar",
+      "npcId": 121911,
+      "boss": false,
+      "image": "/images/fallback/taerar.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/121911"
+    },
+    {
+      "name": "Ysondre",
+      "slug": "ysondre",
+      "npcId": 102679,
+      "boss": true,
+      "image": "/images/ysondre.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/102679"
+    },
+    {
+      "name": "Baron Kazum",
+      "slug": "baron-kazum",
+      "npcId": 117670,
+      "boss": false,
+      "image": "/images/fallback/baron-kazum.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/117670"
+    },
+    {
+      "name": "Lord Skwol",
+      "slug": "lord-skwol",
+      "npcId": 117672,
+      "boss": false,
+      "image": "/images/fallback/lord-skwol.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/117672"
+    },
+    {
+      "name": "High Marshal Whirlaxis",
+      "slug": "high-marshal-whirlaxis",
+      "npcId": 117667,
+      "boss": false,
+      "image": "/images/fallback/high-marshal-whirlaxis.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/117667"
+    },
+    {
+      "name": "Prince Skaldrenox",
+      "slug": "prince-skaldrenox",
+      "npcId": 117666,
+      "boss": false,
+      "image": "/images/fallback/prince-skaldrenox.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/117666"
+    },
+    {
+      "name": "Eranikus, Tyrant of Dream",
+      "slug": "eranikus-tyrant-of-dream",
+      "npcId": 15491,
+      "boss": false,
+      "image": "/images/fallback/eranikus-tyrant-of-dream.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15491"
+    },
+    {
+      "name": "Lieutenant General Nokhor",
+      "slug": "lieutenant-general-nokhor",
+      "npcId": 15818,
+      "boss": false,
+      "image": "/images/fallback/lieutenant-general-nokhor.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15818"
+    },
+    {
+      "name": "Maws",
+      "slug": "maws",
+      "npcId": 141092,
+      "boss": false,
+      "image": "/images/fallback/maws.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/141092"
+    },
+    {
+      "name": "Omen",
+      "slug": "omen",
+      "npcId": 15467,
+      "boss": false,
+      "image": "/images/fallback/omen.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/15467"
+    },
+    {
+      "name": "Prince",
+      "slug": "prince",
+      "npcId": null,
+      "boss": false,
+      "image": "/images/fallback/prince.svg",
+      "imageKind": "avatar",
+      "source": "generated"
+    },
+    {
+      "name": "Earth Lord",
+      "slug": "earth-lord",
+      "npcId": 146217,
+      "boss": false,
+      "image": "/images/fallback/earth-lord.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/146217"
+    },
+    {
+      "name": "Raging Fire Lord",
+      "slug": "raging-fire-lord",
+      "npcId": 189955,
+      "boss": false,
+      "image": "/images/fallback/raging-fire-lord.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/189955"
+    },
+    {
+      "name": "Unbridled Storm Lord",
+      "slug": "unbridled-storm-lord",
+      "npcId": 185784,
+      "boss": false,
+      "image": "/images/fallback/unbridled-storm-lord.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/185784"
+    },
+    {
+      "name": "Glacial Ice Lord",
+      "slug": "glacial-ice-lord",
+      "npcId": 189933,
+      "boss": false,
+      "image": "/images/fallback/glacial-ice-lord.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/189933"
+    },
+    {
+      "name": "Kordac, Dormant Protector",
+      "slug": "kordac-dormant-protector",
+      "npcId": 229334,
+      "boss": true,
+      "image": "/images/kordac-dormant-protector.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/229334"
+    },
+    {
+      "name": "Shurrai, Atrocity of Undersea",
+      "slug": "shurrai-atrocity-of-undersea",
+      "npcId": 221224,
+      "boss": true,
+      "image": "/images/shurrai-atrocity-of-undersea.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/221224"
+    },
+    {
+      "name": "Orta, Broken Mountain",
+      "slug": "orta-broken-mountain",
+      "npcId": 221067,
+      "boss": true,
+      "image": "/images/orta-broken-mountain.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/221067"
+    },
+    {
+      "name": "Gobfather",
+      "slug": "gobfather",
+      "npcId": 231821,
+      "boss": true,
+      "image": "/images/gobfather.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/231821"
+    },
+    {
+      "name": "Reshanor, Untethered",
+      "slug": "reshanor-untethered",
+      "npcId": 238319,
+      "boss": true,
+      "image": "/images/reshanor-untethered.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/238319"
+    },
+    {
+      "name": "Cragpine",
+      "slug": "cragpine",
+      "npcId": 244424,
+      "boss": true,
+      "image": "/images/cragpine.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/244424"
+    },
+    {
+      "name": "Lu'ashal",
+      "slug": "luashal",
+      "npcId": 244762,
+      "boss": true,
+      "image": "/images/luashal.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/244762"
+    },
+    {
+      "name": "Thorm'belan",
+      "slug": "thormbelan",
+      "npcId": 249776,
+      "boss": true,
+      "image": "/images/thormbelan.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/249776"
+    },
+    {
+      "name": "Predaxas",
+      "slug": "predaxas",
+      "npcId": 248864,
+      "boss": true,
+      "image": "/images/predaxas.png",
+      "imageKind": "journal",
+      "source": "wowhead:npc/248864"
+    },
+    {
+      "name": "Nexus-Captain Leth'ir",
+      "slug": "nexus-captain-lethir",
+      "npcId": 260875,
+      "boss": false,
+      "image": "/images/fallback/nexus-captain-lethir.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/260875"
+    },
+    {
+      "name": "Imperator Pertinax",
+      "slug": "imperator-pertinax",
+      "npcId": 252308,
+      "boss": false,
+      "image": "/images/fallback/imperator-pertinax.svg",
+      "imageKind": "avatar",
+      "source": "wowhead:npc/252308"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "deepthought",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A standalone naming service that hands out World of Warcraft NPC names, with art, to any service that asks.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Roobyx/deepThough.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsc -p tsconfig.json && node --watch dist/server.js",
+    "catalog": "node scripts/build-catalog.mjs",
+    "catalog:refresh": "node scripts/build-catalog.mjs --refresh",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "check": "npm run build && node --test \"dist/test/*.test.js\" && npx biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.14",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

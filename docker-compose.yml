@@ -1,0 +1,22 @@
+# deepThought on its own. This is deliberately not part of any other stack:
+# PackPack, or any other caller, reaches it over the network.
+#
+#   docker compose up -d --build
+#   open http://localhost:8787
+
+name: deepthought
+
+services:
+  deepthought:
+    build: .
+    image: deepthought:1.0.0
+    pull_policy: build
+    restart: unless-stopped
+    environment:
+      PORT: '8787'
+      HOST: 0.0.0.0
+      # Set this when a proxy terminates TLS so image URLs are absolute and
+      # correct: https://deepthought.example.com
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-}
+    ports:
+      - '${DEEPTHOUGHT_PUBLISHED_PORT:-8787}:8787'

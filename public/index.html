@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>deepThough — agent names</title>
+    <meta
+      name="description"
+      content="A standalone naming service that hands out World of Warcraft NPC names, with art, to any service that asks."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <p class="eyebrow">deepthought</p>
+        <h1>Ask for a name.<br /><span>Get a legend.</span></h1>
+        <p class="lede">
+          A standalone naming service. Any service can ask for an agent name and get a
+          World of Warcraft NPC back, with art where the archive has it.
+        </p>
+        <div class="actions">
+          <button id="assign" class="button" type="button">Ask for a name</button>
+          <output id="readout" class="readout" aria-live="polite">Nothing picked yet.</output>
+        </div>
+        <p id="stats" class="stats">Loading the archive…</p>
+      </div>
+    </header>
+
+    <main class="archive">
+      <div class="archive__bar">
+        <label class="search">
+          <span>Search the archive</span>
+          <input id="search" type="search" placeholder="Ragnaros, Onyxia, Lich King…" autocomplete="off" />
+        </label>
+        <p class="api-hint">
+          <code>GET /v1/names/random</code> · <code>POST /v1/names/assign</code>
+        </p>
+      </div>
+      <section id="grid" class="grid" aria-live="polite"></section>
+      <p id="empty" class="empty" hidden>No name matches that search.</p>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Names and journal art from World of Warcraft, © Blizzard Entertainment. Art is used to
+        identify the NPC and is not covered by this project's MIT license.
+      </p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
